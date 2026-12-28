@@ -8,6 +8,7 @@ part of 'payment_data.dart';
 
 PaymentData _$PaymentDataFromJson(Map<String, dynamic> json) => PaymentData(
   pg: json['pg'] as String?,
+  channelKey: json['channelKey'] as String?,
   payMethod: json['pay_method'] as String,
   escrow: json['escrow'] as bool?,
   merchantUid: json['merchant_uid'] as String,
@@ -69,6 +70,7 @@ PaymentData _$PaymentDataFromJson(Map<String, dynamic> json) => PaymentData(
 Map<String, dynamic> _$PaymentDataToJson(PaymentData instance) =>
     <String, dynamic>{
       'pg': ?instance.pg,
+      'channelKey': ?instance.channelKey,
       'pay_method': instance.payMethod,
       'escrow': ?instance.escrow,
       'merchant_uid': instance.merchantUid,
